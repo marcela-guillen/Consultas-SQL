@@ -13,7 +13,7 @@ class PedidosController extends Controller
  /**
      * Recupera todos los pedidos asociados al usuario con ID 2.    
      */
-    public function ejercico2(){
+    public function ejercicio2(){
         try {
 
             // Busca todos los pedidos donde el usuario_id sea 2

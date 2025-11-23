@@ -29,7 +29,7 @@ class DatabaseSeeder extends Seeder
             ['nombre' => 'Miguel Duarte',    'correo' => 'miguel@example.com',    'telefono' => '7444-8899'],
             ['nombre' => 'Sofía Aguilar',    'correo' => 'sofia@example.com',     'telefono' => '7701-3488'],
             ['nombre' => 'Diego Castillo',   'correo' => 'dcastillo@example.com', 'telefono' => '7922-6677'],
-            ['nombre' => 'Natalia Prieto',   'correo' => 'nprieto@example.com',   'telefono' => '7633-9012'],
+            ['nombre' => 'Ramira Prieto',   'correo' => 'nprieto@example.com',   'telefono' => '7633-9012'],
             ['nombre' => 'Esteban Cornejo',  'correo' => 'esteban@example.com',   'telefono' => '7811-4477'],
         ];
 
